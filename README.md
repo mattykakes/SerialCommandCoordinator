@@ -158,4 +158,4 @@ We leverage Host-Side Testing (compiling natively for Linux via EpoxyDuino) to v
 * **Line-Endings**: Compatibility with both Unix (\n) and Windows (\r\n) terminators.
 
 ## Support
-If you enjoyed using this library, please feel free to [Buy me a Coffee](https://buymeacoffee.com/mattykakesmakes) 🍵😉
+If you enjoyed using this library, please feel free to [Buy me a Coffee](https://buymeacoffee.com/mattykakes) 🍵😉
